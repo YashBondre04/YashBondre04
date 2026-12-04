@@ -19,27 +19,27 @@ I specialize in building scalable web applications and advanced browser-native s
 ### 🛠️ Tech Stack & Tools
 
 **Frontend:**
-<br/>
-<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
+`<br/>`
+`<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>`
+`<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>`
+`<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>`
+`<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js"/>`
+`<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>`
 
 **Backend & Databases:**
-<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
-<img src="https://img.shields.io/badge/Strapi-2E7EEA?style=for-the-badge&logo=strapi&logoColor=white" alt="Strapi"/>
+`<br/>`
+`<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>`
+`<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>`
+`<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>`
+`<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>`
+`<img src="https://img.shields.io/badge/Strapi-2E7EEA?style=for-the-badge&logo=strapi&logoColor=white" alt="Strapi"/>`
 
 **DevOps, Tools & AI:**
-<br/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/Chrome_Extensions-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Extensions"/>
+`<br/>`
+`<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>`
+`<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>`
+`<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>`
+`<img src="https://img.shields.io/badge/Chrome_Extensions-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Extensions"/>`
 
 ---
 
@@ -50,6 +50,7 @@ I specialize in building scalable web applications and advanced browser-native s
 An **autonomous pull request review system** that transforms GitHub webhooks into a multi-agent AI workflow. When developers open or update PRs, the system automatically generates structured code reviews and pytest test suites—eliminating manual review bottlenecks while maintaining output safety through validation gates.
 
 **Technical Architecture:**
+
 - **Multi-Agent Orchestration:** Uses **CrewAI** framework to coordinate three specialized agents (Reviewer, Tester, Reporter) that work in parallel on each changed file, then synthesize findings into a unified Markdown report
 - **Diff-Scoped Analysis:** Agents focus exclusively on changed files via PR diff API, reducing context noise and LLM costs
 - **Structured LLM Output:** **Google Gemini API** generates deterministic test code and reviews; output validated against actual PR filenames to prevent hallucination artifacts
@@ -57,12 +58,14 @@ An **autonomous pull request review system** that transforms GitHub webhooks int
 - **Production-Grade Reliability:** Exponential backoff retry logic, stateless agent memory, health checks, and containerized deployment with Gunicorn
 
 **Tech Stack:**
+
 - **Languages & Frameworks:** Python 3.10+, Flask, CrewAI
 - **AI & LLM Integration:** Google Gemini 2.5 Flash, LiteLLM with configurable retry/timeout
 - **GitHub Integration:** PyGithub, webhook signature verification (x-hub-signature-256)
 - **DevOps & Deployment:** Docker, Gunicorn, environment-based configuration (GitHub PAT or App credentials)
 
 **Key Highlights:**
+
 - ✅ **Production-Ready:** Full deployment guide, Docker Compose with health checks, non-root container runtime
 - ✅ **Intelligent Safeguards:** Output validation blocks PR comments if filenames outside diff appear in LLM response
 - ✅ **Scalable Design:** Stateless agents + background queue handle concurrent PR events without database dependency
@@ -75,6 +78,7 @@ An **autonomous pull request review system** that transforms GitHub webhooks int
 A **CMS-driven full-stack gaming brand platform** that showcases game content and brand storytelling through cinematic visuals. Decoupled architecture separates the content layer (Strapi) from the presentation layer (React frontend), enabling rapid content updates without redeployment while maintaining production-grade performance and scalability.
 
 **Technical Architecture:**
+
 - **Decoupled CMS Strategy:** Backend (Strapi v5) serves REST API with structured content collections (pages, media, hero configurations); frontend consumes and renders dynamically, enabling marketers to update site content without code changes
 - **High-Fidelity Animations:** **Framer Motion** orchestrates smooth hero animations, section transitions, and micro-interactions; **Swiper** handles cinematic slider galleries with responsive breakpoints
 - **Media Optimization:** **Supabase Storage** integration for CDN-accelerated image/video delivery; lazy loading prevents above-the-fold bloat
@@ -82,12 +86,14 @@ A **CMS-driven full-stack gaming brand platform** that showcases game content an
 - **Deployment Pipeline:** Separate Railway deployment for Strapi backend (managed Node.js + PostgreSQL), static frontend deployment on edge network
 
 **Tech Stack:**
+
 - **Frontend:** React 18, Vite, React Router, Framer Motion, Swiper, Tailwind CSS, Radix UI, AOS animations
 - **Backend & CMS:** Strapi 5.38.0, Node.js, PostgreSQL, Supabase (storage + contact form backend)
 - **Styling & Animation:** Tailwind CSS, PostCSS, Autoprefixer, class-variance-authority
 - **DevOps & Hosting:** Railway (backend), Vercel/static hosting (frontend), environment variable management
 
 **Key Highlights:**
+
 - ✅ **Content Scalability:** Strapi CMS enables non-technical team to manage pages, media, and structured data post-launch
 - ✅ **Performance Optimized:** Code splitting via Vite, lazy image loading, CDN-backed media delivery
 - ✅ **Seamless UX:** Advanced animations with Framer Motion create cinematic gaming brand experience
@@ -100,6 +106,7 @@ A **CMS-driven full-stack gaming brand platform** that showcases game content an
 A **B2B/B2C SaaS marketing website** for a financial software platform. High-fidelity design-to-code translation with fluid animations and responsive layouts demonstrates modern SaaS UI patterns—gradient overlays, glass-morphism effects, 3D WebGL graphics, and smooth motion choreography drive user engagement and conversion.
 
 **Technical Architecture:**
+
 - **Next.js Full-Stack:** Hybrid rendering (static generation for marketing pages, ISR for dynamic content); built-in API routes for backend integration
 - **Advanced Visual Effects:** **OGL** (WebGL library) renders 3D graphics for interactive visual sections; **Motion library** creates smooth scroll-triggered animations; Framer Motion handles component-level transitions
 - **Email Integration:** **Resend** + **Mailersend** for transactional emails; Nodemailer fallback for SMTP compatibility
@@ -107,6 +114,7 @@ A **B2B/B2C SaaS marketing website** for a financial software platform. High-fid
 - **Analytics & Monitoring:** Vercel Analytics integration for production performance tracking
 
 **Tech Stack:**
+
 - **Frontend & Framework:** Next.js 16, React 19, TypeScript, Vite
 - **Styling & Animation:** Tailwind CSS v4, PostCSS, Motion (Framer Motion alternative), class-variance-authority
 - **Advanced Graphics:** OGL (WebGL 3D graphics), Three.js (3D math library), @types/three
@@ -115,6 +123,7 @@ A **B2B/B2C SaaS marketing website** for a financial software platform. High-fid
 - **Analytics & Deployment:** Vercel Analytics, Vercel (platform-native deployment)
 
 **Key Highlights:**
+
 - ✅ **High-Fidelity Design Translation:** Pixel-perfect Figma-to-code implementation with smooth animations
 - ✅ **Enterprise-Grade Performance:** Next.js ISR + Vercel Edge Network = fast global delivery
 - ✅ **Modern SaaS Aesthetics:** 3D WebGL effects, glass-morphism, gradient overlays, motion choreography
@@ -128,6 +137,7 @@ A **B2B/B2C SaaS marketing website** for a financial software platform. High-fid
 A **stateless AI-powered developer productivity API** built as a **24-hour take-home assignment**. Demonstrates clean code execution under strict time constraints while prioritizing production-readiness: hybrid rule-based + LLM analysis detects behavioral patterns in developer activity logs (fragmented workflows, burnout cycles, deep focus) and delivers personalized coaching insights without database overhead.
 
 **Technical Architecture:**
+
 - **Hybrid Analysis Pipeline:** 4-step architecture—Data Ingestion → Rule-Based Metrics (pure Python math) → Pattern Classification (5 behavior types with evidence) → LLM Insight Generation (Google Gemini provides coaching)
 - **Stateless Design:** No persistent storage; all computation happens in-request via Docker container, enabling zero-setup reviewer execution and simplified deployment
 - **Pattern Detection Engine:** Deterministic Python logic calculates: total active time, app distributions, distraction %, context switches, focus session duration; thresholds trigger pattern classification
@@ -135,12 +145,14 @@ A **stateless AI-powered developer productivity API** built as a **24-hour take-
 - **Docker-First Deployment:** Containerized Flask app with health checks, environment variable injection, non-root runtime
 
 **Tech Stack:**
+
 - **Backend & Framework:** Python 3.11, Flask 3.0.3, Google Generative AI SDK
 - **Core Libraries:** python-dotenv (environment config)
 - **Deployment & Infrastructure:** Docker, Gunicorn (production server)
 - **Quality:** Clean separation of concerns (rule_engine.py, llm_service.py, validators.py)
 
 **Key Highlights:**
+
 - ✅ **Agile Execution:** 24-hour turnaround with zero technical debt; clean layered architecture
 - ✅ **Reviewer-Friendly:** Stateless design = no database setup or migrations; Docker Compose `up --build` → ready to test
 - ✅ **Hybrid AI Approach:** Combines deterministic rules (low hallucination risk) with LLM insights (human-like coaching)
@@ -154,6 +166,7 @@ A **stateless AI-powered developer productivity API** built as a **24-hour take-
 A **high-performance local business SPA** built for a driving school client. Demonstrates end-to-end **SEO strategy** (local, on-site, off-site, GEO, AEO) that **directly drove customer acquisition**—schema markup, keyword targeting, and WhatsApp CRM integration converted search traffic into qualified leads while maintaining pixel-perfect responsive design and <2s page load times.
 
 **Technical Architecture:**
+
 - **SEO-Optimized Stack:** React 19 + TypeScript + Vite for fast builds; semantic HTML for crawlability; JSON-LD LocalBusiness schema with service area coverage
 - **Local SEO Strategy:**
   - **On-Page:** Target keywords ("driving training Najafgarh", "motor classes Delhi", "RTO assistance") embedded in headings, meta tags, structured content
@@ -165,6 +178,7 @@ A **high-performance local business SPA** built for a driving school client. Dem
 - **Performance Optimization:** Vite code splitting, CSS purging, WebP images with lazy loading = consistent <2s page load times
 
 **Tech Stack:**
+
 - **Frontend & Build:** React 19, TypeScript, Vite 8.0.12, React Router
 - **Styling & Animation:** Tailwind CSS 3.4.19, Framer Motion 12.40.0, OGL 1.0.11, Lucide React icons
 - **SEO & Analytics:** Schema.org JSON-LD, Open Graph meta tags, Google Site Verification
@@ -172,6 +186,7 @@ A **high-performance local business SPA** built for a driving school client. Dem
 - **DevOps & Deployment:** Vercel (serverless deployment with automatic CI/CD), PostCSS + Autoprefixer
 
 **Key Highlights:**
+
 - ✅ **Proven Business Impact:** SEO strategy directly contributed to customer acquisition; WhatsApp CRM drove qualified leads
 - ✅ **Local SEO Excellence:** Schema markup, geo-targeted keywords, FAQ optimization = top SERP positions for local searches
 - ✅ **Performance-First:** Vite optimized builds, WebP images, lazy loading = sub-2s load times on 4G
@@ -188,6 +203,7 @@ A **high-performance local business SPA** built for a driving school client. Dem
 **Project:** Customer behavior analysis to determine mobile app vs. website focus strategy.
 
 **Technical Approach:**
+
 - **EDA & Visualization:** Pandas DataFrames for data loading/cleaning; Matplotlib + Seaborn for distribution analysis and correlation heatmaps
 - **Feature Engineering:** Derived metrics from session length, time-on-app, time-on-website, membership duration
 - **Linear Regression Modeling:** Scikit-Learn pipeline for model training and coefficient interpretation
@@ -205,6 +221,7 @@ A **high-performance local business SPA** built for a driving school client. Dem
 **Project:** Predictive modeling for total water consumption based on demographic & environmental factors.
 
 **Technical Approach:**
+
 - **Data Preprocessing:** Handled missing values, feature scaling, train/test split
 - **Feature Engineering:** Population, rainfall, agricultural/industrial/domestic usage as predictors
 - **Model Selection:** Tested Linear Regression and Decision Tree; evaluated via RMSE, MAE, R²
@@ -222,6 +239,7 @@ A **high-performance local business SPA** built for a driving school client. Dem
 **Project:** Emergency call pattern analysis for Montgomery County, PA dataset (Kaggle).
 
 **Technical Approach:**
+
 - **Time-Series Analysis:** Examined call distributions by hour, day-of-week, month; identified peak demand periods
 - **Categorical Analysis:** Countplots for call types (Traffic, Fire, EMS); heatmaps for temporal/categorical intersections
 - **Geographical Insights:** Zip code + township data enabled regional demand mapping
@@ -236,6 +254,7 @@ A **high-performance local business SPA** built for a driving school client. Dem
 ---
 
 **Key Data Science Highlights (All Projects):**
+
 - ✅ **End-to-End Pipelines:** Data ingestion → cleaning → EDA → modeling → insights
 - ✅ **Statistical Rigor:** Proper train/test splits, cross-validation, performance metrics interpretation
 - ✅ **Business Translation:** Converted technical findings into actionable recommendations
@@ -246,9 +265,9 @@ A **high-performance local business SPA** built for a driving school client. Dem
 
 ### 📄 Resume Preview
 
-[![Yash Bondre Resume](./image.png)](./Yash_Bondre_April_2026.pdf)
+[![Yash Bondre Resume](./image.png)](./Yash_Bondre_Software_Engineer.pdf)
 
-> 📥 **[Download PDF Resume](./Yash_Bondre_April_2026.pdf)**
+> 📥 **[Download PDF Resume](./Yash_Bondre_Software_Engineer.pdf)**
 
 ---
 
@@ -267,7 +286,7 @@ A **high-performance local business SPA** built for a driving school client. Dem
 
 ### 🤝 Let's Connect!
 
-[<img align="left" alt="LinkedIn" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />](https://linkedin.com/in/yash-bondre)
-[<img align="left" alt="Email" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" />](mailto:yashbondre092@gmail.com)
+[`<img align="left" alt="LinkedIn" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />`](https://linkedin.com/in/yash-bondre)
+[`<img align="left" alt="Email" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" />`](mailto:yashbondre092@gmail.com)
 
 <br />

@@ -8,10 +8,10 @@ I specialize in building scalable web applications and advanced browser-native s
 
 ### 🙋 About Me
 
-- 🎓 **Education:** Bachelor's degree in Computer Science & Design from New Horizon Institute of Technology and Management.
-- 💼 **Experience:** Recently worked as a **Full Stack Developer Intern** at Blood Nexus Studios, building a scalable CMS-driven web application with React.js, Strapi, and PostgreSQL.
+- 🎓 **Education:** B.E. in Computer Science & Design (2026) from New Horizon Institute of Technology and Management, Thane.
+- 💼 **Experience:** Most recently worked as a **Full Stack Developer** at **IT Automation LLC** (NC, USA · Remote), building a multi-tenant PPM SaaS platform with Next.js, React, TypeScript, Express.js, Prisma, and PostgreSQL; previously **React Developer Intern (Full Stack)** at **Blood Nexus Studios**, plus **Freelance** client delivery.
 - 🔭 **Currently Building:** **SnapFlow**, an advanced Chrome extension that captures live webpages as editable documents with powerful export, annotation, and document workflow features.
-- 🌱 **Learning & Exploring:** Browser internals, advanced Chrome extension architecture, AI workflows, and scalable full-stack systems.
+- 🌱 **Learning & Exploring:** Multi-tenant SaaS architecture, AI agentic workflows, browser internals, and scalable full-stack systems.
 - 📫 **How to reach me:** [yashbondre092@gmail.com](mailto:yashbondre092@gmail.com)
 
 ---
@@ -24,10 +24,14 @@ I specialize in building scalable web applications and advanced browser-native s
 `<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>`
 `<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>`
 `<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js"/>`
+`<img src="https://img.shields.io/badge/Redux_Toolkit-593D88?style=for-the-badge&logo=redux&logoColor=white" alt="Redux Toolkit"/>`
 `<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>`
 
 **Backend & Databases:**
 `<br/>`
+`<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>`
+`<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>`
+`<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma"/>`
 `<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>`
 `<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>`
 `<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>`
@@ -37,9 +41,36 @@ I specialize in building scalable web applications and advanced browser-native s
 **DevOps, Tools & AI:**
 `<br/>`
 `<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>`
+`<img src="https://img.shields.io/badge/AWS_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="AWS S3"/>`
+`<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright"/>`
 `<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>`
 `<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>`
 `<img src="https://img.shields.io/badge/Chrome_Extensions-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Extensions"/>`
+
+---
+
+### 💼 Work Experience
+
+#### **Full Stack Developer** — *IT Automation LLC, NC, USA (Remote)* | `Jul 2026 – Nov 2026`
+
+- Architected and built core modules for a **multi-tenant PPM SaaS platform** using **Next.js, React, TypeScript, Express.js, Prisma, and PostgreSQL** across frontend, backend, APIs, and database schemas.
+- Engineered an **Agile delivery engine** linking backlog planning and Kanban with a 4-tier work-item hierarchy, WIP limits, sprint capacity guardrails, and optimistic UI to prevent over-allocation.
+- Designed an interactive **Gantt scheduling system** with task dependencies and **Critical Path Method (CPM)** calculations to identify schedule variance, task float, and delivery risks.
+- Implemented **multi-tenant RBAC**, data validation, and high-performance tables with **TanStack Table**, inline editing, hierarchical WBS views, and state management for complex project data.
+- Developed an **Earned Value Management (EVM)** engine and portfolio dashboards with **Recharts** and **React Grid Layout** tracking CPI, SPI, EAC, S-Curves, labor burn, and expense ledgers.
+- Built a multi-tenant document manager with **AWS S3 presigned URLs**, SVAR File Manager, and a **Tiptap** Markdown editor, plus **Nodemailer** onboarding and timesheet approvals.
+- Authored **12 Playwright E2E test suites** covering RBAC, timesheets, and workspaces, while hardening APIs with **Zod**, **Helmet**, Command Palette, and RAID tracking.
+- Served as a core engineering and product member, partnering with founders on architecture, feature prioritization, technical feasibility, product strategy, and roadmaps from MVP to release.
+
+#### **React Developer Intern (Full Stack)** — *Blood Nexus Studios, Thane, India* | `Feb 2026 – Mar 2026`
+
+- Developed and deployed a CMS-driven web application using **React.js, Strapi, PostgreSQL, and Cloudinary** for optimized media delivery.
+- Built and integrated REST APIs, resolved asynchronous UI rendering bottlenecks, and managed deployment pipelines across **Vercel** and **Railway**.
+
+#### **Freelance Full Stack & SEO Developer** — *Rishab Motor Driving Training School* | [Live](https://rishabmotor.vercel.app) · [Repo](https://github.com/YashBondre04/DrivingTrainingSchool)
+
+- Delivered an end-to-end **freelance client SPA** using **React 19, TypeScript, Vite, Tailwind CSS, Framer Motion, and OGL WebGL** with sub-2s page loads.
+- Executed full **local SEO strategy** (`LocalBusiness` JSON-LD schema, geo-targeted keywords, FAQ SERP optimization) and **WhatsApp Web API** lead capture, directly driving qualified customer leads.
 
 ---
 
@@ -73,7 +104,7 @@ An **autonomous pull request review system** that transforms GitHub webhooks int
 
 ---
 
-#### 2. **Revolver Rift Website** | [Live](revolverrift-yash.vercel.app) | [Repo](https://github.com/YashBondre04/revolverrift_dev)
+#### 2. **Revolver Rift Website** | [Live](https://revolverrift-yash.vercel.app) | [Repo](https://github.com/YashBondre04/revolverrift_dev)
 
 A **CMS-driven full-stack gaming brand platform** that showcases game content and brand storytelling through cinematic visuals. Decoupled architecture separates the content layer (Strapi) from the presentation layer (React frontend), enabling rapid content updates without redeployment while maintaining production-grade performance and scalability.
 
@@ -161,9 +192,9 @@ A **stateless AI-powered developer productivity API** built as a **24-hour take-
 
 ---
 
-#### 5. **Rishab Motor Driving Training School Website** | [Live](https://rishabmotor.vercel.app) | [Repo](https://github.com/YashBondre04/DrivingTrainingSchool)
+#### 5. **Rishab Motor Driving Training School Website** *(Freelance Project)* | [Live](https://rishabmotor.vercel.app) | [Repo](https://github.com/YashBondre04/DrivingTrainingSchool)
 
-A **high-performance local business SPA** built for a driving school client. Demonstrates end-to-end **SEO strategy** (local, on-site, off-site, GEO, AEO) that **directly drove customer acquisition**—schema markup, keyword targeting, and WhatsApp CRM integration converted search traffic into qualified leads while maintaining pixel-perfect responsive design and <2s page load times.
+A **freelance high-performance local business SPA** built for a driving school client. Demonstrates end-to-end **SEO strategy** (local, on-site, off-site, GEO, AEO) that **directly drove customer acquisition**—schema markup, keyword targeting, and WhatsApp CRM integration converted search traffic into qualified leads while maintaining pixel-perfect responsive design and <2s page load times.
 
 **Technical Architecture:**
 
@@ -267,7 +298,7 @@ A **high-performance local business SPA** built for a driving school client. Dem
 
 [![Yash Bondre Resume](./image.png)](./Yash_Bondre_Software_Engineer.pdf)
 
-> 📥 **[Download PDF Resume](./Yash_Bondre_Software_Engineer.pdf)**
+> 📥 **[Download PDF Resume](https://github.com/YashBondre04/YashBondre04/raw/main/Yash_Bondre_Software_Engineer.pdf)** · 👁️ **[View PDF on GitHub](./Yash_Bondre_Software_Engineer.pdf)**
 
 ---
 
